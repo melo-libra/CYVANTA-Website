@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CYVANTA | Threat Assessment</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #071426;
+  color: white;
+}
+header {
+  padding: 25px;
+  background: #10243d;
+  display: flex;
+  justify-content: space-between;
+}
+header h2 { color: #29b6f6; }
+main {
+  max-width: 850px;
+  margin: 50px auto;
+  padding: 20px;
+}
+h1 { color: #29b6f6; }
+.card {
+  background: #142b45;
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 10px;
+}
+select, textarea, input {
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0;
+  box-sizing: border-box;
+  border-radius: 5px;
+  border: none;
+}
+button {
+  background: #078bd1;
+  color: white;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover { background: #056ba5; }
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #10243d;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h2>CYVANTA</h2>
+<a href="index.html" style="color:white">Home</a>
+</header>
+
+<main>
+<h1>Cyber Threat Assessment</h1>
+<p>Identify potential digital threats and discover the next steps towards protecting your digital environment.</p>
+
+<div class="card">
+<h2>Common Cyber Threats</h2>
+<p>Phishing and suspicious emails</p>
+<p>Account hacking and unauthorized access</p>
+<p>Malware and suspicious downloads</p>
+<p>Online scams and identity theft</p>
+<p>Data breaches and privacy exposure</p>
+</div>
+
+<div class="card">
+<h2>Report a Cybersecurity Concern</h2>
+<form id="threatForm">
+<label>What type of threat are you experiencing?</label>
+<select id="threat" required>
+<option value="">Select a threat</option>
+<option>Phishing or suspicious email</option>
+<option>Account compromise</option>
+<option>Malware or suspicious software</option>
+<option>Online fraud or scam</option>
+<option>Data breach</option>
+<option>Other security concern</option>
+</select>
+
+<label>Describe what happened (do not include passwords or sensitive information).</label>
+<textarea id="details" rows="5" required></textarea>
+
+<button type="submit">Review My Concern</button>
+</form>
+<p id="result"></p>
+</div>
+
+<div class="card">
+<h2>Immediate Safety Advice</h2>
+<ul>
+<li>Do not click suspicious links.</li>
+<li>Never share passwords or verification codes.</li>
+<li>Change compromised passwords using a trusted device.</li>
+<li>Enable multi-factor authentication.</li>
+<li>Contact your bank immediately if financial information is compromised.</li>
+</ul>
+</div>
+</main>
+
+<footer>
+<p>CYVANTA Technologies | Cybersecurity Assistance Platform</p>
+<p>Building a safer digital world.</p>
+</footer>
+
+<script>
+document.getElementById("threatForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+  document.getElementById("result").textContent =
+  "Thank you. Your concern has been reviewed locally. This demonstration does not submit or store reports. Seek professional assistance for active incidents.";
+});
+</script>
+
+</body>
+</html>
