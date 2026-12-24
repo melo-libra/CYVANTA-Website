@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Report a Threat | CYVANTA</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #071426;
+    color: white;
+}
+header {
+    background: #0d2340;
+    padding: 22px;
+    text-align: center;
+}
+header h1 {
+    color: #39bdf8;
+}
+main {
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 25px;
+}
+h2 {
+    color: #39bdf8;
+}
+p {
+    line-height: 1.6;
+}
+label {
+    display: block;
+    margin-top: 18px;
+}
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    box-sizing: border-box;
+    border-radius: 5px;
+    border: 1px solid #789;
+}
+button {
+    margin-top: 22px;
+    padding: 13px 22px;
+    background: #168bd2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.notice {
+    background: #142d49;
+    padding: 15px;
+    border-left: 4px solid #39bdf8;
+}
+#response {
+    margin-top: 20px;
+    color: #70e0a0;
+}
+a {
+    color: #39bdf8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>CYVANTA</h1>
+<p>Your Digital World Deserves Protection</p>
+</header>
+
+<main>
+<h2>Report a Cyber Threat</h2>
+
+<p>
+Have you encountered suspicious online activity?
+Use this demonstration form to describe your concern.
+</p>
+
+<div class="notice">
+<strong>Important:</strong> This is a demonstration.
+Reports are not transmitted, monitored or stored.
+Do not enter passwords, financial details or other sensitive information.
+</div>
+
+<form id="reportForm">
+
+<label>Threat category</label>
+<select required>
+<option value="">Select a category</option>
+<option>Phishing or suspicious email</option>
+<option>Hacked account</option>
+<option>Online scam or fraud</option>
+<option>Suspicious website or link</option>
+<option>Other cyber threat</option>
+</select>
+
+<label>Describe what happened</label>
+<textarea rows="6" placeholder="Describe the suspicious activity without including sensitive information." required></textarea>
+
+<button type="submit">Submit Demonstration</button>
+
+</form>
+
+<p id="response"></p>
+
+<p><a href="index.html">Return to CYVANTA homepage</a></p>
+
+</main>
+
+<script>
+document.getElementById("reportForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+    document.getElementById("response").textContent =
+    "Thank you. Your report has been reviewed locally. This demonstration does not submit or store reports. Seek professional assistance for an active incident.";
+    this.reset();
+});
+</script>
+
+</body>
+</html>
